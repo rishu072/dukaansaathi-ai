@@ -12,6 +12,12 @@ docker compose up --build
 
 Open http://localhost:3000. No `.env` file or API key is needed. The UI is served by nginx on port 3000 and proxies `/api` to the FastAPI backend inside Compose.
 
+## Vercel demo deployment
+
+Import this repository into Vercel with the repository root as the project root. The root `vercel.json` builds the frontend and routes `/api` requests to the FastAPI function.
+
+This deployment is a public demo: it has no authentication, and its SQLite database lives in temporary serverless storage. Use fake data only; records may disappear or differ between function instances. Do not use it for real shop or customer data.
+
 ## Stack
 
 React + Vite + Tailwind, FastAPI, SQLite (`/data/dukaansaathi.db` in the named volume `dukaansaathi_data`).
